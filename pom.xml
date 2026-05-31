@@ -10,9 +10,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.learning.dev.spring</groupId>
-	<artifactId>spring-rest-crud-jpa</artifactId>
+	<artifactId>spring-rest-mvc-crud-jpa</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>spring-rest-crud-jpa</name>
+	<name>spring-rest-mvc-crud-jpa</name>
 	<description>Demo project for Spring Boot-jpa</description>
 	<url/>
 	<licenses>

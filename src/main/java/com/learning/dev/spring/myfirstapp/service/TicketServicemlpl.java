@@ -16,7 +16,7 @@ import tools.jackson.databind.json.JsonMapper;
 public class TicketServicemlpl implements TicketService{
 
 	private TicketRepository ticketRepository;
-	private JsonMapper jsonMapper;
+	private JsonMapper  jsonMapper;
 	
 	@Autowired
 	public TicketServicemlpl(TicketRepository ticketRepository, JsonMapper jsonMapper) {
@@ -29,13 +29,13 @@ public class TicketServicemlpl implements TicketService{
 		
 		return ticketRepository.save(tickets);
 	}
-
+	
 	@Override
 	public void updateTicket(Ticket tickets) {
 		
 		ticketRepository.save(tickets);
 	}
-
+	
 	@Override
 	public Ticket findById(long ticketsid) {
 		Optional<Ticket>result = ticketRepository.findById(ticketsid);
@@ -48,19 +48,19 @@ public class TicketServicemlpl implements TicketService{
 		}
 		return ticketRepository;
 	}
-
+	
 	@Override
 	public List<Ticket> findAll() {
 		
 		return ticketRepository.findAll();
 	}
-
+	
 	@Override
 	public void deleteById(long ticketsid) {
 		
 		ticketRepository.deleteById(ticketsid);
 	}
-
+	
 	@Override
 	public void deleteAllTicket() {
 		
